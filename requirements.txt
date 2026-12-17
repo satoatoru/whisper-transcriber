@@ -1,0 +1,4 @@
+faster-whisper>=1.0
+# optional
+tkinterdnd2>=0.3      # drag and drop
+sv-ttk>=2.6           # dark theme
